@@ -1,0 +1,47 @@
+:root {
+  color: #182335;
+  background: #f5f7fb;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  box-sizing: border-box;
+  width: min(36rem, calc(100% - 2rem));
+  margin: clamp(2rem, 12vh, 7rem) auto;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid #dce2ec;
+  border-radius: 1rem;
+  background: white;
+}
+
+h1 {
+  margin: 0;
+  line-height: 1.15;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 0.45rem;
+  background: #2055a6;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid #182335;
+  outline-offset: 3px;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+#api-status {
+  min-height: 1.5em;
+  margin-bottom: 0;
+}
